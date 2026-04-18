@@ -1,0 +1,5 @@
+vendor/
+tmp/
+logs/
+.env
+.git
